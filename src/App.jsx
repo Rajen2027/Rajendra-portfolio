@@ -361,7 +361,7 @@ const projects = [
             </h3>
 
             <p>
-              AZ-900 and AZ-301 Certified Training
+              AZ-901 and AZ-301 Certified Training
             </p>
 
             <p>
