@@ -7,6 +7,7 @@ function App() {
   const skills = [
     "Microsoft Excel",
     "Python",
+    "java",
     "SQL",
     "Power BI",
     "Pandas",
